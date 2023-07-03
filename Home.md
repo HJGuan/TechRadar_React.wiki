@@ -23,7 +23,7 @@ Here is a small [demo](#aSmallDemo) of the app.
 To check out the client-server structure and the roles of each component, please see this [link](#AppStructure).
 
 ## Run it locally
-If you are interested in running it on your local machine, follow [this small guide](RunItLocally)
+If you are interested in running it on your local machine, follow [this small guide](RunItLocally).
 
 
 
