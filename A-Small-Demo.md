@@ -17,9 +17,21 @@ Now C++ is moved to the right place.
 We can also do multiple selections by dragging a rectangle on the radar.
 ![Screenshot 2023-07-03 at 03 07 51](https://github.com/HJGuan/TechRadar_React/assets/49683560/63883bde-df92-487e-a007-bd7c390ee658)
 ![Screenshot 2023-07-03 at 03 08 03](https://github.com/HJGuan/TechRadar_React/assets/49683560/c4dec843-8f9c-44b6-867a-0fcbc075933f)
-All spots inside my rectangle are selected. In this Selection panel you can do sorting, filtering, do batch select, and delete.
+All spots inside my rectangle are selected. 
+In this Selection panel, you can do sorting, filtering, batch selection, and batch deletion:
+![Screenshot 2023-07-03 at 03 08 24](https://github.com/HJGuan/TechRadar_React/assets/49683560/4f23cea5-8eb4-46aa-b32a-05d1e1a853e9)
+![Screenshot 2023-07-03 at 03 08 35](https://github.com/HJGuan/TechRadar_React/assets/49683560/bcd65426-b4e9-4e92-9659-6dbed2fbcb71)
+![Screenshot 2023-07-03 at 03 09 03](https://github.com/HJGuan/TechRadar_React/assets/49683560/2ee160ac-11d4-4bb9-bc26-9871f5c5b712)
 
-2. Clearing/Resetting the Radar: Users have the ability to clear all existing techs on the radar and initialize it to a clean state.
+
+
+There is a "Clear all" button, by clicking which all spots will be removed.  
+![Screenshot 2023-07-03 at 03 10 29](https://github.com/HJGuan/TechRadar_React/assets/49683560/99da924a-14f1-4a3e-84b3-13e5adec6f41)
+
+There is an "Initialize" button, by clicking which the original 73 tech spots provided by the raw database will be readded.
+![Screenshot 2023-07-03 at 03 10 52](https://github.com/HJGuan/TechRadar_React/assets/49683560/d1ec8f51-ee0c-4482-bf3b-f775dd9fb32c)
+
+ Users have the ability to clear all existing techs on the radar and initialize it to a clean state.
 
 3. Selecting Techs:
    - Single Selection: Users can click on individual tech spots to select them. Once a tech spot is selected, it will be displayed in the Selection Panel. From there, users can delete the selected tech or update its information such as tech name, quadrants, and rings.
@@ -33,11 +45,9 @@ All spots inside my rectangle are selected. In this Selection panel you can do s
 
 
 
-![Screenshot 2023-07-03 at 03 08 24](https://github.com/HJGuan/TechRadar_React/assets/49683560/4f23cea5-8eb4-46aa-b32a-05d1e1a853e9)
-![Screenshot 2023-07-03 at 03 08 35](https://github.com/HJGuan/TechRadar_React/assets/49683560/bcd65426-b4e9-4e92-9659-6dbed2fbcb71)
-![Screenshot 2023-07-03 at 03 09 03](https://github.com/HJGuan/TechRadar_React/assets/49683560/2ee160ac-11d4-4bb9-bc26-9871f5c5b712)
-![Screenshot 2023-07-03 at 03 10 29](https://github.com/HJGuan/TechRadar_React/assets/49683560/99da924a-14f1-4a3e-84b3-13e5adec6f41)
-![Screenshot 2023-07-03 at 03 10 52](https://github.com/HJGuan/TechRadar_React/assets/49683560/d1ec8f51-ee0c-4482-bf3b-f775dd9fb32c)
+
+
+
 ![Screenshot 2023-07-03 at 03 11 18](https://github.com/HJGuan/TechRadar_React/assets/49683560/8c3d2e35-79da-47ad-bf99-b2a7c74dc030)
 ![Screenshot 2023-07-03 at 03 11 31](https://github.com/HJGuan/TechRadar_React/assets/49683560/27097a66-2c38-4ba6-bf50-3770616e69ae)
 ![Screenshot 2023-07-03 at 03 12 11](https://github.com/HJGuan/TechRadar_React/assets/49683560/0a351046-345a-4a6b-8710-66920c5ed711)
