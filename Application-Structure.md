@@ -9,3 +9,6 @@
    - AdminSelectionPanelSearch.js: handles the search box, suggestions, and the "list-all" button.
    - Entries.js: handles fetching entries from the backend.
    - InfoHeader.js and InfoTable.js: stores the static data of the origin page, etc the introduction of the tech rader.
+
+2. Server-side:
+   [Express](https://expressjs.com/) and [MongoDB](https://www.mongodb.com/) Integration: The server-side is implemented using Express, which provides a RESTful API for CRUD operations. MongoDB is used as the database to store and retrieve data for the frontend.
