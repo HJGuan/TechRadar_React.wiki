@@ -15,10 +15,6 @@ The project introduces several new functionalities to enhance the Tech Radar exp
 4. Searching: The search panel enables users to find specific technologies on the radar. As users input a string into the search bar, suggestions will be provided. Users can select multiple technologies from the suggestions list. Once selected, they can perform the same actions mentioned in the "Selecting Techs" section.
 
 
-
-2. Server-side:
-   [Express](https://expressjs.com/) and [MongoDB](https://www.mongodb.com/) Integration: The server-side is implemented using Express, which provides a RESTful API for CRUD operations. MongoDB is used as the database to store and retrieve data for the frontend.
-
 ## To Run it locally:
 1. To start the backend:
 ```bash
