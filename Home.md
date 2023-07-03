@@ -14,6 +14,9 @@ The project introduces several new functionalities to enhance the Tech Radar exp
    - Cancel Selection: Users can cancel their selection by clicking on any blank area on the page.
 4. Searching: The search panel enables users to find specific technologies on the radar. As users input a string into the search bar, suggestions will be provided. Users can select multiple technologies from the suggestions list. Once selected, they can perform the same actions mentioned in the "Selecting Techs" section.
 
+Here is a small [demo](#aSmallDemo) of the app.
+
+
 ## [How is it implemented](#Appication Structure)
 
 
