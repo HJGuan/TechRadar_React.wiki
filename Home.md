@@ -1,7 +1,8 @@
 # Tech Radar with React
-
+![Screenshot 2023-07-03 at 03 05 50](https://github.com/HJGuan/TechRadar_React/assets/49683560/e735690d-9211-4045-96ca-3d02e0765322)
 ## Introduction
 This is a recreation of the [Tech Radar of Zalando](https://opensource.zalando.com/tech-radar/#). In this project, I have implemented a data management system using React for the frontend, Node.js for the backend, and MongoDB for database storage.
+
 
 ## New Functionalities
 The project introduces several new functionalities to enhance the Tech Radar experience:
