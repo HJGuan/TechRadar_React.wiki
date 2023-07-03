@@ -1,8 +1,18 @@
 ![Screenshot 2023-07-03 at 03 05 50](https://github.com/HJGuan/TechRadar_React/assets/49683560/9ef1a2a3-977a-4b23-99ec-d6ab591c1efd)
 The project introduces several new functionalities to enhance the Tech Radar experience:
 
+
+Adding New Technologies (referred to as "tech"): An Admin Panel allows users to add new tech spots to the radar. Users will be prompted to provide the name, Quadrants, and Rings of the tech they want to add：
 ![Screenshot 2023-07-03 at 03 19 34](https://github.com/HJGuan/TechRadar_React/assets/49683560/ca368cee-9000-46be-bf76-49f993f6a894)
-1. Adding New Technologies (referred to as "tech"): An Admin Panel allows users to add new tech spots to the radar. Users will be prompted to provide the name, Quadrants, and Rings of the tech they want to add.
+
+![Screenshot 2023-07-03 at 03 06 46](https://github.com/HJGuan/TechRadar_React/assets/49683560/f05093fb-1e6c-4ac9-926b-631f41f6da08)
+New Tech Spot C++ added.
+
+However, I found that I put it into the wrong quadrant. It should be in "Languages", not "Infrastructure". Now I will select this spot by clicking either the spot on the radar or its legend.
+![Screenshot 2023-07-03 at 03 07 20](https://github.com/HJGuan/TechRadar_React/assets/49683560/540919e6-ffd6-47e7-84f9-ac66d94a066e)
+On the right side, the search box turns into a selection panel should the data of the current selection. Now we can select "Languages" and also maybe change its rings and click "Update".
+![Screenshot 2023-07-03 at 03 07 30](https://github.com/HJGuan/TechRadar_React/assets/49683560/14483fae-f7ca-46e9-b419-0db0efe34ee0)
+
 2. Clearing/Resetting the Radar: Users have the ability to clear all existing techs on the radar and initialize it to a clean state.
 
 3. Selecting Techs:
@@ -11,10 +21,10 @@ The project introduces several new functionalities to enhance the Tech Radar exp
    - Cancel Selection: Users can cancel their selection by clicking on any blank area on the page.
 4. Searching: The search panel enables users to find specific technologies on the radar. As users input a string into the search bar, suggestions will be provided. Users can select multiple technologies from the suggestions list. Once selected, they can perform the same actions mentioned in the "Selecting Techs" section.
 
-![Screenshot 2023-07-03 at 03 06 46](https://github.com/HJGuan/TechRadar_React/assets/49683560/f05093fb-1e6c-4ac9-926b-631f41f6da08)
-![Screenshot 2023-07-03 at 03 07 01](https://github.com/HJGuan/TechRadar_React/assets/49683560/ddaf6df9-7fdf-4e91-b54b-ef135c45793a)
-![Screenshot 2023-07-03 at 03 07 20](https://github.com/HJGuan/TechRadar_React/assets/49683560/540919e6-ffd6-47e7-84f9-ac66d94a066e)
-![Screenshot 2023-07-03 at 03 07 30](https://github.com/HJGuan/TechRadar_React/assets/49683560/14483fae-f7ca-46e9-b419-0db0efe34ee0)
+
+
+
+
 ![Screenshot 2023-07-03 at 03 07 51](https://github.com/HJGuan/TechRadar_React/assets/49683560/63883bde-df92-487e-a007-bd7c390ee658)
 ![Screenshot 2023-07-03 at 03 08 03](https://github.com/HJGuan/TechRadar_React/assets/49683560/c4dec843-8f9c-44b6-867a-0fcbc075933f)
 ![Screenshot 2023-07-03 at 03 08 24](https://github.com/HJGuan/TechRadar_React/assets/49683560/4f23cea5-8eb4-46aa-b32a-05d1e1a853e9)
