@@ -26,5 +26,4 @@ To check out the client-server structure and the roles of each component, please
 ## Run it locally
 If you are interested in running it on your local machine, follow [this small guide](RunItLocally).
 
-
-
+Thank you for reading!
